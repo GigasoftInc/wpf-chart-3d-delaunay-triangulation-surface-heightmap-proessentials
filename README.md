@@ -2,7 +2,7 @@
 
 A ProEssentials v10 WPF .NET 8 demonstration of 3D Delaunay triangulation
 using Pe3doWpf — the ProEssentials 3D scientific graph object. Loads the same
-70-point acoustic survey data as [example 147](https://github.com/GigasoftInc/wpf-chart-delaunay-triangulation-contour-proessentials)
+70-point acoustic survey data as [example 147](https://github.com/GigasoftInc/wpf-chart-delaunay-triangulation-2d-contour-proessentials)
 but renders it as an interactive rotating **3D heightmap surface** rather than
 a 2D contour fill.
 
@@ -24,7 +24,7 @@ same time.
 
 ## Delaunay3D vs Delaunay 2D Contour
 
-This example and [example 147](https://github.com/GigasoftInc/wpf-chart-delaunay-triangulation-contour-proessentials) use the same 70-point dataset and the same color scale — the difference is the chart object and rendering dimension:
+This example and [example 147](https://github.com/GigasoftInc/wpf-chart-delaunay-triangulation-2d-contour-proessentials) use the same 70-point dataset and the same color scale — the difference is the chart object and rendering dimension:
 
 | Feature | Example 147 | Example 414 (this repo) |
 |---------|-------------|-------------------------|
@@ -203,8 +203,8 @@ Package restore is automatic on build.
 
 ## Related Examples
 
-- [WPF Delaunay 2D Contour — Example 147](https://github.com/GigasoftInc/wpf-chart-delaunay-triangulation-contour-proessentials)
-- [WPF Heatmap Spectrogram — Grid-Based Contour](https://github.com/GigasoftInc/wpf-chart-heatmap-spectrogram-proessentials)
+- [WPF Delaunay 2D Contour — Example 147](https://github.com/GigasoftInc/wpf-chart-delaunay-triangulation-2d-contour-proessentials)
+- [WPF Heatmap Spectrogram — Grid-Based Contour](https://github.com/GigasoftInc/wpf-heatmap-2d-contour-spectrogram-frequency-proessentials)
 - [WPF Quickstart — Simple Scientific Graph](https://github.com/GigasoftInc/wpf-chart-quickstart-proessentials)
 - [3D Realtime Surface — ComputeShader](https://github.com/GigasoftInc/wpf-3d-surface-realtime-computeshader-proessentials)
 - [All Examples — GigasoftInc on GitHub](https://github.com/GigasoftInc)
